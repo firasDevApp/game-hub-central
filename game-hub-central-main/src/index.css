@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Gaming Dark Theme */
+    --background: 220 30% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 30% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 190 100% 50%;
+    --primary-foreground: 220 30% 8%;
+
+    --secondary: 270 70% 60%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 15 100% 60%;
+    --accent-foreground: 220 30% 8%;
+
+    --muted: 220 20% 20%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 18%;
+    --ring: 190 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Gaming specific colors */
+    --gaming-cyan: 190 100% 50%;
+    --gaming-purple: 270 70% 60%;
+    --gaming-orange: 15 100% 60%;
+    --gaming-dark: 220 30% 8%;
+    --gaming-card: 220 25% 12%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(190 100% 50%), hsl(270 70% 60%));
+    --gradient-accent: linear-gradient(135deg, hsl(15 100% 60%), hsl(270 70% 60%));
+    --gradient-hero: linear-gradient(180deg, hsl(220 30% 8%), hsl(220 30% 12%));
+    
+    /* Shadows & Glows */
+    --glow-cyan: 0 0 20px hsl(190 100% 50% / 0.5);
+    --glow-purple: 0 0 20px hsl(270 70% 60% / 0.5);
+    --shadow-card: 0 8px 32px hsl(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer components {
+  .gaming-gradient {
+    background: var(--gradient-primary);
+  }
+  
+  .gaming-card {
+    background: hsl(var(--gaming-card));
+    backdrop-filter: blur(10px);
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+  }
+  
+  .gaming-button {
+    background: var(--gradient-primary);
+    transition: all 0.3s ease;
+  }
+  
+  .gaming-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--glow-cyan);
+  }
+}
