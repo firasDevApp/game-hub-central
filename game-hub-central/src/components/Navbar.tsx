@@ -21,7 +21,7 @@ export const Navbar = () => {
           <div className="flex items-center gap-6">
             <Link to="/">
               <Button variant="ghost" className="hover:text-primary transition-colors">
-                Accueil
+                Home
               </Button>
             </Link>
             <Link to="/shop">
@@ -34,9 +34,9 @@ export const Navbar = () => {
                 Marketplace
               </Button>
             </Link>
-            <Link to="/about">
+            <Link to="/games">
               <Button variant="ghost" className="hover:text-primary transition-colors">
-                À propos
+                Games
               </Button>
             </Link>
             <Link to="/chat">

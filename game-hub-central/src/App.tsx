@@ -9,7 +9,7 @@ import Shop from "./pages/Shop";
 import ProductDetail from "./pages/ProductDetail";
 import Marketplace from "./pages/Marketplace";
 import Cart from "./pages/Cart";
-import About from "./pages/About";
+import Games from "./pages/Games";
 import Chat from "./pages/Chat";
 import Chatbot from "./pages/Chatbot";
 import NotFound from "./pages/NotFound";
@@ -29,7 +29,7 @@ const App = () => (
             <Route path="/product/:id" element={<ProductDetail />} />
             <Route path="/marketplace" element={<Marketplace />} />
             <Route path="/cart" element={<Cart />} />
-            <Route path="/about" element={<About />} />
+            <Route path="/games" element={<Games />} />
             <Route path="/chat" element={<Chat />} />
             <Route path="/chatbot" element={<Chatbot />} />
             <Route path="*" element={<NotFound />} />
